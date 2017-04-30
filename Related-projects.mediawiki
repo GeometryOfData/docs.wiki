@@ -4,16 +4,13 @@
 |-
 ! Project name
 ! Updated
-! Link
 ! Description
 |-
-! Alternating Diffusion
+! [//roy.lederman.name/alternating-diffusion/ Alternating Diffusion]
 | 2015
-| [//roy.lederman.name/alternating-diffusion/ external link]
 | Demo of alternating diffusion 
 |-
-! Siamese Networks/ Common Variable
+! [//github.com/ushaham/CommonVariableLearning Siamese Networks/ Common Variable]
 | 2016
-| [//github.com/ushaham/CommonVariableLearning github project]
 | Demo of common variable learning using deep Siamese networks
 |}
