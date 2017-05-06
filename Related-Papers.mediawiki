@@ -15,7 +15,7 @@
 |-
 |}
 
-== Alternating Diffusion Papers ==
+== Alternating Diffusion and Common Variable Papers ==
 
 {| class="wikitable"
 |-
