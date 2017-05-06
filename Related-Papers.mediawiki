@@ -8,8 +8,8 @@
 ! Title + link
 ! Description
 |-
-! Journal
-| Coifman, Lafon (2006)
+| Journal
+! Coifman, Lafon (2006)
 | [http://www.sciencedirect.com/science/article/pii/S1063520306000546 Diffusion maps]
 | Diffusion maps framework
 |-
@@ -24,8 +24,8 @@
 ! Title + link
 ! Description
 |-
-! Journal
-| Lederman, Talmon (2015)
+| Journal
+! Lederman, Talmon (2015)
 | [https://doi.org/10.1016/j.acha.2015.09.002 Learning the geometry of common latent variables using alternating-diffusion]
 | Alternating diffusion framework
 |-
