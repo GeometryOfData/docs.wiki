@@ -19,7 +19,31 @@ __TOC__
 | [http://www.sciencedirect.com/science/article/pii/S1063520306000546 Diffusion maps]
 | Diffusion maps framework
 |-
+| Dissertation
+! Lafon (2006)
+| [https://690cd646-a-62cb3a1a-s-sites.googlegroups.com/site/stefansresearchpapers/home/dissertation.pdf Diffusion maps and geometric harmonics]
+| Diffusion maps framework
+|-
 |}
+
+== Matrices ==
+
+{| class="wikitable"
+|-
+! Journal/conf
+! Authors
+! Title + link
+! Description
+|-
+| Journal
+! Gavish, Coifman (2012)
+| [https://doi.org/10.1016/j.acha.2012.02.001 Sampling, denoising and compression of matrices by coherent matrix organization]
+| the "questionnaire"
+|-
+|}
+
+
+
 
 == Alternating Diffusion and Common Variable Papers ==
 
