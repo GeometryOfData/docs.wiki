@@ -40,6 +40,11 @@ __TOC__
 | [https://doi.org/10.1016/j.acha.2012.02.001 Sampling, denoising and compression of matrices by coherent matrix organization]
 | the "questionnaire"
 |-
+| Journal 
+! Mishne, Talmon, Meir, Schiller, Lavzin, Dubi, Coifman (2016)
+| [http://ieeexplore.ieee.org/document/7548324/ Hierarchical Coupled-Geometry Analysis for Neuronal Structure and Activity Pattern Discovery]
+| 3D questionnaire
+|-
 |}
 
 
@@ -77,4 +82,10 @@ __TOC__
 ! [//github.com/ushaham/CommonVariableLearning Siamese Networks/ Common Variable]
 | 2016
 | Demo of common variable learning using deep Siamese networks
+|-
+! [https://github.com/hgfalling/pyquest  Bi-organization] /
+[https://github.com/gmishne/pyquest  Tri-organization]
+| 2014 / 2016
+| Python implementation of diffusion analysis of transposable arrays
+for 2D matrices and rank-3 tensors
 |}
